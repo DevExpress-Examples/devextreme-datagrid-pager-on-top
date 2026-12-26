@@ -2,9 +2,9 @@
   <dx-pagination
     [width]="componentWidth"
     [allowedPageSizes]="allowedPageSizes"
-    [pageIndex]="pageIndex"
-    [itemCount]="itemCount"
-    [pageSize]="pageSize"
+    [pageIndex]="pageIndex()"
+    [itemCount]="itemCount()"
+    [pageSize]="pageSize()"
     [showNavigationButtons]="true"
     [showInfo]="true"
     (pageIndexChange)="onPageIndexChange($event)"
@@ -24,8 +24,8 @@
         rowRenderingMode="virtual"
       ></dxo-data-grid-scrolling>
       <dxo-data-grid-paging
-        [pageSize]="pageSize"
-        [pageIndex]="pageIndex - 1"
+        [pageSize]="pageSize()"
+        [pageIndex]="pageIndex() - 1"
       ></dxo-data-grid-paging>
       <dxo-data-grid-pager [visible]="false"></dxo-data-grid-pager>
 
